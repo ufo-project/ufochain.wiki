@@ -103,7 +103,7 @@ API will include the following methods:
 
 
 ## create_address
-Creates a new receiver address with given comment and expiration (`expired/never/24h`).
+Creates a new receiver address with given comment.
 
 `-->`
 ```json
@@ -113,7 +113,6 @@ Creates a new receiver address with given comment and expiration (`expired/never
 	"method" : "create_address", 
 	"params" :
 	{
-		"expiration" : "24h",
 		"comment" : "John Smith"
 	}
 }
@@ -187,8 +186,8 @@ Get all the addresses in the wallet. Use `own=true` to get all the own addresses
 			"29510b33fac0cb20695fd3b836d835451e600c4224d8fb335dc1a68271deb9b6b5b",
 			"category": "",
 			"create_time": 1553174321,
-			"duration": 1520,
-			"expired": true,
+			"duration": 0,
+			"expired": false,
 			"comment": "",
 			"own": true 
 		}
@@ -221,7 +220,7 @@ Delete specific address from the wallet.
 ```
 
 ## edit_address
-Edit specific address in the wallet, you can change the `comment` or expiration to `expired/never/24h` or do both things at the same time.
+Edit specific address in the wallet, you can change the `comment`.
 
 `-->`
 ```json
@@ -232,8 +231,7 @@ Edit specific address in the wallet, you can change the `comment` or expiration 
 	"params":
 	{
 		"address" : "29510b33fac0cb20695fd3b836d835451e600c4224d8fb335dc1a68271deb9b6b5b",
-		"comment" : "John Smith",
-		"expiration" : "expired"
+		"comment" : "John Smith"
 	}
 }
 ```
