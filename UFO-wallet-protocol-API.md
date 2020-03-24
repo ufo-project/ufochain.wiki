@@ -681,5 +681,3 @@ Also, don't forget to send a user `key` in every JSONRPC request to the API now:
 
 ## TLS encryption
 Add `--use_tls=1` to enable TLS encryption. Also, you have to buy the certificates or create self signed certificates on your local machine and pass them using `--tls_cert` and `--tls_key` parameters.
-
-If you are only testing you can download the sample certificate and key files from here:  
