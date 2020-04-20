@@ -29,7 +29,7 @@ TLS protocol options:
   --tls_reject_unauthorized (=true) server will reject any connection which is not authorized with the list of supplied CAs
 ```
 
-`./wallet-api --node_addr=172.104.249.212:8101 --pass=123` for example.
+`./wallet-api --node_addr=127.0.0.1:20015 --pass=123` for example.
 
 ### Demo code
 Here is a code on NodeJS to get all the UTXOs, for example:
