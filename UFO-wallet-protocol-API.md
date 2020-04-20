@@ -1,7 +1,8 @@
 
 # UFO wallet protocol API
 
-Wallet API has the same structure as Node Stratum API protocol (JSON RPC 2.0 over TCP connection) and should have an online connection to the node. However, it can work over HTTP if you will use `--api_use_http=1` option, send POST requests to `http://x.x.x.x:port/api/wallet` in this case.
+Wallet API has the same structure as Node Stratum API protocol (JSON RPC 2.0 over TCP connection) and should have an online connection to the node. However, it can work over HTTP if you will use `--api_use_http=1` option, send POST requests to `http://x.x.x.x:port/api/wallet` in this case. 
+ 
 
 ## How to use
 
@@ -29,7 +30,21 @@ TLS protocol options:
   --tls_reject_unauthorized (=true) server will reject any connection which is not authorized with the list of supplied CAs
 ```
 
-`./wallet-api --node_addr=127.0.0.1:20015 --pass=123` for example.
+* If you would like to run ufo-node on local for example
+
+```
+./ufo-node --treasury_path=treasury.bin --port=20015 --peer mainnet-node01.ufo.link:20015, mainnet-node02.ufo.link:20015, mainnet-node03.ufo.link:20015
+./wallet-api --node_addr=127.0.0.1:20015 --pass=<your wallet pass>
+``` 
+
+* If you just want to connect to public node for example
+```
+./wallet-api --node_addr=mainnet-node01.ufo.link:20015 --pass=<your wallet pass>
+```
+
+* BTW:
+`--api_use_http=1` make wallet-api work on HTTP-JSONRPC, and `--ip_whitelist=127.0.0.1` make your wallet-api service access just only local environment.
+
 
 ### Demo code
 Here is a code on NodeJS to get all the UTXOs, for example:
