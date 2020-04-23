@@ -286,7 +286,7 @@ Sends transactions with a specific value to a given address.
 
 `txId` you can provide your own transaction ID.
 
-You can also preselect specific UTXOs for a transaction by adding `coins` array parameter, like `"coins" : ["00057e8eca5673476e6f726d000000000000015d3ef79800", "00057e8eca1233476e6f726d000000000000015d3ef79800"]`
+You can also preselect specific UTXOs for a transaction by adding `coins` array parameter, like `"coins" : ["00057e8eca5673476e6f726d000000000000015d3ef79800", "1f5df08a420fd7d06e6f726d010000000000000005f5e100"]`
 
 `<--`
 ```json
@@ -448,14 +448,15 @@ To do a pagination use `count/skip` parameters:
 	"result":
 	[
 		{
-			"id" : 123,
-			"amount" : 12345,
-			"maturity" : 60,
-			"type" : "mine",
-			"createTxId" : "10c4b760c842433cb58339a0fafef3db",
-			"spentTxId" : "",
-			"status" : 2,
-			"status_string" : "maturing"
+			"amount": 100000000,
+			"createTxId": "f1930fd8bd224c829616c5e15eca6552",
+			"id": "1f5df08a420fd7d06e6f726d010000000000000005f5e100",
+			"maturity": 138353,
+			"session": 0,
+			"spentTxId": "6e75cef454a840d184396fb449c8b98d",
+			"status": 6,
+			"status_string": "spent",
+			"type": "norm"
 		}
 	]
 }
