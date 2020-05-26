@@ -32,12 +32,12 @@ _Response:_
 
 ```
 {
-"chainwork":"0x1304daa4e",
-"hash":"abdbbe35b65d992568628ea663a92b2ed2ff0906d34149275d0bfa4ae5000000",
-"height":2842,
-"low_horizon":0,
-"peers_count":1,
-"timestamp":1590389629
+  "chainwork":"0x1304daa4e",
+  "hash":"abdbbe35b65d992568628ea663a92b2ed2ff0906d34149275d0bfa4ae5000000",
+  "height":2842,
+  "low_horizon":0,
+  "peers_count":1,
+  "timestamp":1590389629
 }
 ```
 
@@ -55,32 +55,33 @@ _Response:_
 
 ```
 {
-"chainwork":"0x59c8fe66",
-"difficulty":0.79567529503181,
-"found":true,
-"hash":"145d14d0eb002abb8ed2eee08de962463b8c6ce69e1ca9b4dc3041df18000000",
-"height":100,
-"inputs":[],
-"kernels":[
-  {
-    "excess":"0x721795b1f5be24cae4f03c82e88534be67cbebe250699221f95d8af3829cd9d8",
-    "fee":0,
-    "id":"6dc39a97abd256d68d4deff8c999f84d54a6bdfaaa8b77f623f63b149f7f77ec",
-    "maxHeight":18446744073709551615,
-    "minHeight":100
-  }
-],
-"outputs":[
-  {
-    "coinbase":true,
-    "commitment":"0xd72155366e7b4e39b614e479a7042815b5a2777f58a19746abba6b7f7cddac9e",
-    "incubation":0,
-    "maturity":340
-  }
-],
-"prev":"e7723728eea8d328faa513070096ac617c9974f2286bd6462591f7de18000000",
-"subsidy":500000000,
-"timestamp":1590129894}
+  "chainwork":"0x59c8fe66",
+  "difficulty":0.79567529503181,
+  "found":true,
+  "hash":"145d14d0eb002abb8ed2eee08de962463b8c6ce69e1ca9b4dc3041df18000000",
+  "height":100,
+  "inputs":[],
+  "kernels":[
+    {
+      "excess":"0x721795b1f5be24cae4f03c82e88534be67cbebe250699221f95d8af3829cd9d8",
+      "fee":0,
+      "id":"6dc39a97abd256d68d4deff8c999f84d54a6bdfaaa8b77f623f63b149f7f77ec",
+      "maxHeight":18446744073709551615,
+      "minHeight":100
+    }
+  ],
+  "outputs":[
+    {
+      "coinbase":true,
+      "commitment":"0xd72155366e7b4e39b614e479a7042815b5a2777f58a19746abba6b7f7cddac9e",
+      "incubation":0,
+      "maturity":340
+    }
+  ],
+  "prev":"e7723728eea8d328faa513070096ac617c9974f2286bd6462591f7de18000000",
+  "subsidy":500000000,
+  "timestamp":1590129894
+}
 ```
 
 ### blocks
