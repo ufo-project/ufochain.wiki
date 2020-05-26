@@ -23,13 +23,12 @@ Miner sends a solution to the node.
 
 `nonce` - matched nonce for given solution.
 
-`output` - Equhash solition for current difficulty.
 ```
 {
-"id":"212",
-"jsonrpc":"2.0",
-"method":"solution",
-"nonce":"0bb11009afc29dbe"
+    "id":"212",
+    "jsonrpc":"2.0",
+    "method":"solution",
+    "nonce":"0bb11009afc29dbe"
 }
 ```
 
@@ -40,29 +39,29 @@ Miner sends a solution to the node.
 UFO node will send new job automatically to connected miners.
 `id` - is a job index
 
-`input` - block header data hash (with current difficulty) as an input parameter for Equihash.
+`input` - block data hash (with current difficulty) as an input parameter for mining.
 
-`nbits` - Next block nbits.
+`nbits` - block nbits.
 
-`height` - Next block height.
+`height` - block height.
 
-`prev` - Hash of prve block.
+`prev` - Hash of prev block.
 
 ```
 {
-"height":2843,
-"id":"2844",
-"input":"671fa57f424680cbceff49ab4ffebc421ca4cd6fd44c07cd371c35592f7447a8",
-"jsonrpc":"2.0",
-"method":"job",
-"nbits":504365055,
-"prev":"abdbbe35b65d992568628ea663a92b2ed2ff0906d34149275d0bfa4ae5000000"
+    "height":2843,
+    "id":"2844",
+    "input":"671fa57f424680cbceff49ab4ffebc421ca4cd6fd44c07cd371c35592f7447a8",
+    "jsonrpc":"2.0",
+    "method":"job",
+    "nbits":504365055,
+    "prev":"abdbbe35b65d992568628ea663a92b2ed2ff0906d34149275d0bfa4ae5000000"
 }
 ```
 
 ### Result
 
-his is what server will return to `login` or `solution` requests, identified by id string of message has been sent from the miner to the node.
+This is what server will return to `login` or `solution` requests, identified by id string of message has been sent from the miner to the node.
 
 Example 1 (login failed):
 
