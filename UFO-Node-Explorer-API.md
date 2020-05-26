@@ -44,9 +44,13 @@ _Response:_
 ### block
 
 `GET http://x.x.x.x:port/block?height={height}`
+
 or
+
 `GET http://x.x.x.x:port/block?hash={hash}`
+
 or
+
 `GET http://x.x.x.x:port/block?kernel={kernel}`
 
 _Description: Gets block info for specified height, hash or kernel._
